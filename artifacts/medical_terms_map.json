@@ -1,0 +1,1204 @@
+{
+  "version": "1.0",
+  "domains": [
+    "語言溝通",
+    "粗大動作",
+    "精細動作",
+    "認知學習",
+    "社會情緒與互動"
+  ],
+  "entries": [
+    {
+      "id": "LANG-001",
+      "domain": "語言溝通",
+      "age_range_months": [18, 36],
+      "parent_colloquial_examples": [
+        "小孩兩歲半還不太會講話，只會發出單音或嗯嗯啊啊",
+        "都滿一歲半了還不會叫爸爸媽媽，想要什麼只會拉我的手去拿"
+      ],
+      "keywords": [
+        "不會講話",
+        "不太會講話",
+        "還不會說話",
+        "只會單音",
+        "語言慢",
+        "詞彙少",
+        "不會叫爸爸媽媽",
+        "只會嗯嗯啊啊"
+      ],
+      "clinical_term": "表達性語言發展遲緩 (Expressive Language Delay)",
+      "clinical_description": "口語詞彙量或有意義單字表達能力顯著低於同齡發展常模（如 18 個月無有意義單字、24 個月詞彙少於 50 個）。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "復健科",
+        "語言治療師 (ST)"
+      ]
+    },
+    {
+      "id": "LANG-002",
+      "domain": "語言溝通",
+      "age_range_months": [12, 36],
+      "parent_colloquial_examples": [
+        "平常跟他說去拿鞋子或拿杯子好像都聽不懂，有時候像沒聽到一樣",
+        "別人講的話他好像有聽沒有懂，叫他幫忙拿東西常常站在原地"
+      ],
+      "keywords": [
+        "聽不懂指令",
+        "聽不懂人話",
+        "有聽沒有懂",
+        "聽力問題",
+        "對聲音沒反應",
+        "像沒聽到",
+        "理解力慢",
+        "叫不動"
+      ],
+      "clinical_term": "理解性語言發展遲緩與聽覺注意評估 (Receptive Language Delay / Auditory Screening)",
+      "clinical_description": "對日常口語詞彙、簡單指令或環境聲響的理解與反應能力落後同齡常模，需同步安排聽力檢查以排除感覺神經或傳導性聽損。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "復健科",
+        "耳鼻喉科",
+        "語言治療師 (ST)"
+      ]
+    },
+    {
+      "id": "LANG-003",
+      "domain": "語言溝通",
+      "age_range_months": [9, 24],
+      "parent_colloquial_examples": [
+        "已經一歲多了都不會用手指指東西，也不會揮手掰掰或點頭搖頭",
+        "平時很安靜都不太出聲，好像完全沒有想要跟我們溝通的意思"
+      ],
+      "keywords": [
+        "沒有溝通意圖",
+        "完全無溝通意圖",
+        "完全不溝通",
+        "不會用手指",
+        "不會比東西",
+        "不會揮手掰掰",
+        "不會牙牙學語",
+        "安靜不出聲"
+      ],
+      "clinical_term": "前語言溝通意圖缺損 (Pre-linguistic Communication Deficit)",
+      "clinical_description": "缺乏以眼神、手勢（指物、揮手、點頭）或發聲主動向照顧者表達需求或分享意圖的前語言溝通行為，為早期神經發展警訊。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "復健科",
+        "兒童心智科",
+        "語言治療師 (ST)"
+      ]
+    },
+    {
+      "id": "LANG-004",
+      "domain": "語言溝通",
+      "age_range_months": [24, 48],
+      "parent_colloquial_examples": [
+        "兩歲半了只會講車車、喝水這種單字，沒辦法把兩個字拼成短句",
+        "要吃餅乾只會喊餅乾，不會說媽媽我要吃餅乾這種簡單句子"
+      ],
+      "keywords": [
+        "不會組句子",
+        "只會講單字",
+        "講話很短",
+        "不會講短句",
+        "不會講完整句子",
+        "詞彙拼不起來",
+        "只會說名詞"
+      ],
+      "clinical_term": "語句組合與電報式語言發展遲緩 (Delayed Phrase & Sentence Combining)",
+      "clinical_description": "具備部分單字詞彙，但 24 至 30 個月後仍無法自發組合雙詞短語（如動詞＋名詞）或簡單句型來表達完整語意。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "語言治療師 (ST)"
+      ]
+    },
+    {
+      "id": "LANG-005",
+      "domain": "語言溝通",
+      "age_range_months": [30, 60],
+      "parent_colloquial_examples": [
+        "問他要不要喝水，他只會學我最後幾個字說喝水，像鸚鵡學說話",
+        "平常一直背卡通或廣告台詞，你跟我的稱呼常常搞反"
+      ],
+      "keywords": [
+        "學人講話",
+        "鸚鵡式仿說",
+        "重複我的話",
+        "一直背卡通台詞",
+        "你我分不清",
+        "答非所問",
+        "仿說"
+      ],
+      "clinical_term": "仿說現象與代名詞反轉 (Echolalia & Pronoun Reversal)",
+      "clinical_description": "呈現立即性或延遲性機械仿說（重複他人語句或固定媒體台詞），並伴隨你／我人稱代名詞混用及語意轉換困難。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "復健科",
+        "語言治療師 (ST)"
+      ]
+    },
+    {
+      "id": "LANG-006",
+      "domain": "語言溝通",
+      "age_range_months": [36, 72],
+      "parent_colloquial_examples": [
+        "三歲半了講話還是臭乳呆、大舌頭，很多音都糊在一起",
+        "我們家人猜得懂他在講什麼，但幼兒園老師跟外人幾乎聽不懂"
+      ],
+      "keywords": [
+        "臭乳呆",
+        "大舌頭",
+        "發音不清楚",
+        "講話含糊",
+        "外人聽不懂",
+        "咬字不清",
+        "構音問題",
+        "講話糊糊的"
+      ],
+      "clinical_term": "構音異常／語音障礙 (Articulation / Speech Sound Disorder)",
+      "clinical_description": "語音清晰度低於同齡預期（一般 3 歲應達 75% 以上清晰度、4 歲達 90% 以上），出現持續性音素替代、省略或扭曲。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "語言治療師 (ST)"
+      ]
+    },
+    {
+      "id": "LANG-007",
+      "domain": "語言溝通",
+      "age_range_months": [30, 60],
+      "parent_colloquial_examples": [
+        "最近講話一直結巴，要說我想去公園會變成我我我我要去",
+        "急著講話的時候字會卡在喉嚨擠不出來，還會用力眨眼睛"
+      ],
+      "keywords": [
+        "結巴",
+        "口吃",
+        "講話卡住",
+        "一直重複開頭",
+        "話講不出來",
+        "講話斷斷續續",
+        "急著說話就卡"
+      ],
+      "clinical_term": "語暢異常／發展性口吃 (Childhood-Onset Fluency Disorder / Stuttering)",
+      "clinical_description": "說話節律與流暢度受阻，出現音節重複、語音延長或阻斷，若持續超過 6 個月或伴隨次發性用力動作需介入評估。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "語言治療師 (ST)"
+      ]
+    },
+    {
+      "id": "LANG-008",
+      "domain": "語言溝通",
+      "age_range_months": [42, 72],
+      "parent_colloquial_examples": [
+        "四歲多了還是沒辦法好好講出今天在幼兒園發生什麼事，講話跳來跳去",
+        "跟別人聊天只會一直講自己喜歡的恐龍，都不管別人有沒有在聽"
+      ],
+      "keywords": [
+        "不會講發生什麼事",
+        "不會聊天",
+        "自說自話",
+        "雞同鴨講",
+        "敘事能力差",
+        "不會轉述",
+        "不輪流說話"
+      ],
+      "clinical_term": "語用與敘事能力障礙 (Pragmatic Language & Narrative Deficit)",
+      "clinical_description": "雖具備基本句型，但在情境對話輪替、維持話題連貫、時間因果敘事及依對象調整說話方式上表現顯著不足。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "兒童心智科",
+        "語言治療師 (ST)"
+      ]
+    },
+    {
+      "id": "LANG-009",
+      "domain": "語言溝通",
+      "age_range_months": [12, 72],
+      "parent_colloquial_examples": [
+        "原本已經會叫爸爸媽媽還會講十幾個詞了，這幾個月突然不開口說話",
+        "感覺他的語言能力倒退了，以前會說的字現在通通都不會講"
+      ],
+      "keywords": [
+        "語言倒退",
+        "原本會講突然不講",
+        "越來越少講話",
+        "已經學會又忘記",
+        "技能倒退",
+        "突然不開口",
+        "話變少很多"
+      ],
+      "clinical_term": "語言技能退化警訊 (Language Skill Regression)",
+      "clinical_description": "已穩定習得之口語詞彙或溝通能力出現明顯喪失或退化，為高度優先醫療評估警訊，需排除神經退化、癲癇或發展性退化症候群。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "小兒神經科",
+        "兒童心智科",
+        "復健科"
+      ]
+    },
+    {
+      "id": "LANG-010",
+      "domain": "語言溝通",
+      "age_range_months": [6, 36],
+      "parent_colloquial_examples": [
+        "快兩歲了口水還是一直流不停，口水巾每天要換好幾條",
+        "完全不愛咬硬的東西，只肯吃泥狀或軟飯，吃飯常含在嘴裡吞不下去"
+      ],
+      "keywords": [
+        "一直流口水",
+        "不會咀嚼",
+        "含飯不吞",
+        "只吃軟的",
+        "容易嗆到",
+        "口腔肌肉無力",
+        "不吃固體食物"
+      ],
+      "clinical_term": "口腔動作與吞嚥協調遲緩 (Oral Motor & Feeding Coordination Delay)",
+      "clinical_description": "嘴唇閉合、舌頭靈活度或咀嚼吞嚥協調能力不足，可能影響進食安全並連帶干擾後續構音清晰度發展。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "語言治療師 (ST)",
+        "小兒腸胃科"
+      ]
+    },
+    {
+      "id": "GROSS-001",
+      "domain": "粗大動作",
+      "age_range_months": [4, 12],
+      "parent_colloquial_examples": [
+        "五個月了抱起來脖子還是軟軟的，頭會一直往後仰撐不住",
+        "九個月了還不會自己翻身也不會坐穩，放著就整個倒下去"
+      ],
+      "keywords": [
+        "脖子軟軟的",
+        "頭抬不起來",
+        "不會翻身",
+        "還不會坐",
+        "坐不穩",
+        "軀幹沒力",
+        "撐不起來"
+      ],
+      "clinical_term": "嬰幼兒頭部與軀幹姿勢控制遲緩 (Postural & Head Control Delay)",
+      "clinical_description": "未於預期月齡發展出抗重力頭頸穩定（4 個月）、翻身（6 個月）或獨立坐姿維持（8-9 個月），反映早期粗大動作里程碑顯著落後。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "小兒神經科",
+        "復健科",
+        "物理治療師 (PT)"
+      ]
+    },
+    {
+      "id": "GROSS-002",
+      "domain": "粗大動作",
+      "age_range_months": [0, 36],
+      "parent_colloquial_examples": [
+        "抱他的時候覺得全身軟趴趴像布娃娃一樣沒有力氣",
+        "幫他換尿布時兩隻腳僵硬得很難打開，有時還會交叉成剪刀腳"
+      ],
+      "keywords": [
+        "肢體僵硬",
+        "身體很硬",
+        "軟趴趴",
+        "肢體無力",
+        "肌肉無力",
+        "剪刀腳",
+        "張力太高",
+        "張力太低"
+      ],
+      "clinical_term": "肌肉張力異常：低張或高張痙攣 (Abnormal Muscle Tone: Hypotonia / Hypertonia)",
+      "clinical_description": "表現為肢體極度鬆軟無力（低張力）或異常緊繃僵硬、伸展阻力高及下肢內收交叉（高張力），屬高優先神經肌肉評估紅旗。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "小兒神經科",
+        "復健科",
+        "物理治療師 (PT)"
+      ]
+    },
+    {
+      "id": "GROSS-003",
+      "domain": "粗大動作",
+      "age_range_months": [6, 24],
+      "parent_colloquial_examples": [
+        "爬行的時候都只有右邊手腳在用力拖，左邊手腳好像不太會動",
+        "才八個月但一隻手總是緊握著拳頭，幾乎都只用另一邊手去撐"
+      ],
+      "keywords": [
+        "左右不對稱",
+        "只用單邊",
+        "一邊手腳不動",
+        "單手常握拳",
+        "跛腳爬",
+        "兩邊力氣不一樣",
+        "動作不對稱"
+      ],
+      "clinical_term": "動作發展不對稱與單側肢體偏弱 (Motor Asymmetry / Hemiparesis Sign)",
+      "clinical_description": "於嬰幼兒早期出現顯著單側肢體活動度下降、握拳反射持續或爬行不對稱（1 歲前出現強烈慣用手屬異常警訊）。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "小兒神經科",
+        "復健科",
+        "物理治療師 (PT)"
+      ]
+    },
+    {
+      "id": "GROSS-004",
+      "domain": "粗大動作",
+      "age_range_months": [15, 30],
+      "parent_colloquial_examples": [
+        "已經滿一歲半了還不會自己放手走路，一定要大人牽著或扶牆壁",
+        "快兩歲才勉強走幾步，常常走沒兩步就站不住跌倒"
+      ],
+      "keywords": [
+        "不會自己走",
+        "18個月不會走",
+        "一歲半還不會走路",
+        "不敢放手走",
+        "一定要扶著走",
+        "獨立行走困難",
+        "還不會站"
+      ],
+      "clinical_term": "獨立行走發展遲緩 (Delayed Independent Ambulation)",
+      "clinical_description": "超過 18 個月仍無法脫離支撐獨立行走，符合臨床粗大動作發展遲緩紅旗指標，需評估神經肌肉、關節與前庭平衡功能。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "復健科",
+        "小兒神經科",
+        "物理治療師 (PT)"
+      ]
+    },
+    {
+      "id": "GROSS-005",
+      "domain": "粗大動作",
+      "age_range_months": [18, 48],
+      "parent_colloquial_examples": [
+        "會走路已經一年多了，可是平常一直踮著腳尖走，腳跟都不著地",
+        "走路看起來很像跳芭蕾舞，叫他把腳跟放下來沒幾秒又踮起來"
+      ],
+      "keywords": [
+        "踮腳尖",
+        "墊腳尖走路",
+        "腳跟不著地",
+        "用腳尖走",
+        "小腿很緊",
+        "走路像跳芭蕾"
+      ],
+      "clinical_term": "持續性踮腳尖步態 (Persistent Idiopathic or Neurogenic Toe-Walking)",
+      "clinical_description": "兩歲後仍長期呈現前足承重、足跟未著地之步態，需鑑別跟腱緊縮、輕度痙攣張力、感覺統合觸覺防禦或自閉類群伴隨表現。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "小兒骨科",
+        "物理治療師 (PT)"
+      ]
+    },
+    {
+      "id": "GROSS-006",
+      "domain": "粗大動作",
+      "age_range_months": [24, 48],
+      "parent_colloquial_examples": [
+        "兩歲半到三歲了還不會雙腳一起跳離地面，只會一腳跨過去",
+        "跑步看起來很不穩常常平地就絆倒，上下樓梯也很怕不敢跨"
+      ],
+      "keywords": [
+        "不會雙腳跳",
+        "跳不起來",
+        "跑步容易跌倒",
+        "不會爬樓梯",
+        "上下樓梯很怕",
+        "走路常絆倒",
+        "腳步不穩"
+      ],
+      "clinical_term": "跑跳與階梯轉換粗大動作遲緩 (Delayed Running, Jumping & Stair Navigation)",
+      "clinical_description": "下肢肌力、動態平衡或動作時序協調不足，未能於 2.5–3 歲發展出雙腳離地跳躍、流暢跑步及交替上下階梯能力。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "物理治療師 (PT)"
+      ]
+    },
+    {
+      "id": "GROSS-007",
+      "domain": "粗大動作",
+      "age_range_months": [36, 72],
+      "parent_colloquial_examples": [
+        "已經四歲了平衡感還是很差，站著穿褲子或單腳站一秒就歪掉",
+        "在家裡走路常常莫名其妙撞到桌角或門框，看起來很笨拙"
+      ],
+      "keywords": [
+        "平衡感很差",
+        "不會單腳站",
+        "常常撞到東西",
+        "動作笨拙",
+        "不會騎三輪車",
+        "站不穩",
+        "協調性不好"
+      ],
+      "clinical_term": "動態平衡與動作協調發展障礙 (Balance & Developmental Coordination Deficit)",
+      "clinical_description": "前庭平衡整合與本體覺回饋較弱，導致單腳維持、身體空間閃避及雙腳交替踩踏等複合協調表現低於同齡標準。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "物理治療師 (PT)",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "GROSS-008",
+      "domain": "粗大動作",
+      "age_range_months": [36, 72],
+      "parent_colloquial_examples": [
+        "四五歲了拋接大球還是接不到，踢球也常常踢空",
+        "在體能課學新動作比別的小朋友慢很多，手腳都卡卡的不會配合"
+      ],
+      "keywords": [
+        "接不到球",
+        "不會丟球",
+        "踢球踢空",
+        "動作卡卡的",
+        "肢體不協調",
+        "體能跟不上",
+        "運動笨手笨腳"
+      ],
+      "clinical_term": "全身性動作計畫與視動協調困難 (Gross Motor Planning / Dyspraxia)",
+      "clinical_description": "大腦規劃與執行多關節序列動作（Motor Planning）效率較差，常見於球類追蹤拋接及模仿新體操動作時出現困難。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "物理治療師 (PT)",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "GROSS-009",
+      "domain": "粗大動作",
+      "age_range_months": [12, 72],
+      "parent_colloquial_examples": [
+        "原本已經會穩穩走路跟爬樓梯了，這幾個星期突然變得走不動常軟腳",
+        "以前跑得很快現在動作明顯退步，變得很沒力氣不肯自己走"
+      ],
+      "keywords": [
+        "走路退步",
+        "突然不會走",
+        "越來越容易軟腳",
+        "爬樓梯變沒力",
+        "動作明顯倒退",
+        "原本會跑現在不敢走"
+      ],
+      "clinical_term": "已習得粗大動作技能退化 (Gross Motor Skill Regression)",
+      "clinical_description": "原先已具備之站立、行走或爬梯功能出現進行性喪失或肌力下滑，為需緊急轉介小兒神經科排除神經肌肉病變之紅旗警訊。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "小兒神經科",
+        "復健科"
+      ]
+    },
+    {
+      "id": "FINE-001",
+      "domain": "精細動作",
+      "age_range_months": [4, 15],
+      "parent_colloquial_examples": [
+        "六個月大了看到喜歡的玩具也不會伸手去抓，手都一直握緊緊的",
+        "快十個月了還不會把玩具從左手換到右手拿"
+      ],
+      "keywords": [
+        "不會抓東西",
+        "不伸手拿玩具",
+        "手一直握拳",
+        "手張不開",
+        "不會換手拿",
+        "手眼不協調"
+      ],
+      "clinical_term": "早期主動抓握與中線操作發展遲緩 (Delayed Voluntary Grasp & Midline Play)",
+      "clinical_description": "超過 4–6 個月仍持續原始握拳反射、缺乏主動伸手抓物（Reaching）或雙手胸前中線換手操作能力，需優先追蹤神經動作發展。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "復健科",
+        "小兒神經科",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "FINE-002",
+      "domain": "精細動作",
+      "age_range_months": [9, 24],
+      "parent_colloquial_examples": [
+        "已經一歲多了拿小餅乾還是整把用拳頭抓，不會用大拇指跟食指捏",
+        "掉在地上的小東西都捏不起來，手指頭看起來不太靈活"
+      ],
+      "keywords": [
+        "不會用手指捏",
+        "整把抓",
+        "拿不起小東西",
+        "不會捏小餅乾",
+        "手指不靈活",
+        "指尖沒力"
+      ],
+      "clinical_term": "指尖對捏發展遲緩 (Delayed Pincer Grasp)",
+      "clinical_description": "12 個月後仍停留在全掌抓握（Palmar Grasp），未能分化出拇指與食指指腹／指尖對捏（Pincer Grasp）以拿取細小物件。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "FINE-003",
+      "domain": "精細動作",
+      "age_range_months": [18, 36],
+      "parent_colloquial_examples": [
+        "兩歲了積木連疊兩三塊都一直歪掉倒下來，形狀盒也對不準洞口",
+        "翻繪本只會整疊抓起來翻，沒辦法一頁一頁好好翻"
+      ],
+      "keywords": [
+        "不會疊積木",
+        "積木一直倒",
+        "不會放進洞裡",
+        "不會翻書",
+        "對不準洞口",
+        "操作玩具很挫折"
+      ],
+      "clinical_term": "手眼協調與操作疊高能力遲緩 (Visuomotor & Stacking Delay)",
+      "clinical_description": "手部放鬆控制（Controlled Release）與視覺空間對位能力較弱，影響疊高積木、形狀嵌板及翻頁等精細操作表現。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "FINE-004",
+      "domain": "精細動作",
+      "age_range_months": [24, 48],
+      "parent_colloquial_examples": [
+        "兩歲半到三歲自己拿湯匙吃飯還是灑得滿桌都是，手腕都不會轉",
+        "水壺瓶蓋轉不開，穿脫褲子拉拉鍊都要大人全部幫忙"
+      ],
+      "keywords": [
+        "不會拿湯匙",
+        "吃飯灑得到處都是",
+        "不會轉瓶蓋",
+        "不會拉拉鍊",
+        "不會脫褲子",
+        "生活自理很慢",
+        "手指沒力氣"
+      ],
+      "clinical_term": "日常自理精細操作遲緩 (ADL Fine Motor & Forearm Supination Delay)",
+      "clinical_description": "前臂旋後、手部虎口穩定度與雙手協調不足，導致使用湯匙進食、旋開蓋子及穿脫衣物拉鍊等生活自理任務落後同齡。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "FINE-005",
+      "domain": "精細動作",
+      "age_range_months": [30, 60],
+      "parent_colloquial_examples": [
+        "已經三歲半了拿蠟筆還是整隻拳頭握著，完全不會畫圓圈或十字",
+        "塗顏色一直畫到線外面去，每次拿筆就握很緊然後喊不要畫"
+      ],
+      "keywords": [
+        "握筆姿勢怪",
+        "不會拿蠟筆",
+        "不會畫圈圈",
+        "畫畫一直超出線",
+        "握筆太用力",
+        "不喜歡畫畫",
+        "手腕僵硬"
+      ],
+      "clinical_term": "握筆姿勢不成熟與運筆控制障礙 (Immature Grasp & Graphomotor Deficit)",
+      "clinical_description": "手掌內在肌群力量與手指分化不足，停留在掌握或過度代償用力抓筆，無法順利完成適齡幾何仿畫與邊界控筆。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "FINE-006",
+      "domain": "精細動作",
+      "age_range_months": [36, 72],
+      "parent_colloquial_examples": [
+        "四歲了拿安全剪刀完全剪不斷紙，兩隻手不會一隻扶紙一隻剪",
+        "衣服鈕扣扣不進去，串珠子線一直穿不過去就生氣丟掉"
+      ],
+      "keywords": [
+        "不會用剪刀",
+        "剪紙一直卡住",
+        "不會扣鈕扣",
+        "不會串珠",
+        "兩隻手不會配合",
+        "左手不會幫忙固定"
+      ],
+      "clinical_term": "雙側手部協調與工具操作困難 (Bilateral Coordination & Tool Use Deficit)",
+      "clinical_description": "慣用手操作與非慣用手穩定輔助之雙側分工協調不佳，顯著影響使用剪刀剪線、扣鈕扣及穿線串珠等學前手部活動。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "FINE-007",
+      "domain": "精細動作",
+      "age_range_months": [42, 72],
+      "parent_colloquial_examples": [
+        "快五歲了還是不會用筷子夾東西，拿筆寫數字總是寫得忽大忽小",
+        "描虛線都描不準，寫沒兩個字就一直喊手好痠不想寫"
+      ],
+      "keywords": [
+        "不會拿筷子",
+        "寫字手很痠",
+        "描線描不準",
+        "寫字忽大忽小",
+        "字寫不進格子",
+        "虎口沒力"
+      ],
+      "clinical_term": "虎口肌耐力與學前書寫準備度不足 (Dynamic Tripod & Pre-writing Readiness Delay)",
+      "clinical_description": "指尖動態三點抓握穩定度與手部肌耐力不足，導致使用筷子及進行運筆描線、格內仿寫時容易疲勞且控制精準度低。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "FINE-008",
+      "domain": "精細動作",
+      "age_range_months": [18, 60],
+      "parent_colloquial_examples": [
+        "超級討厭玩黏土或手指畫，手沾到一點濕濕黏黏的就大哭要擦手",
+        "帶去玩沙子手碰到沙馬上縮回來，只要會弄髒手的玩具都不肯碰"
+      ],
+      "keywords": [
+        "不敢摸黏土",
+        "怕手髒",
+        "討厭碰顏料",
+        "觸覺敏感",
+        "手碰到濕的就哭",
+        "不肯玩沙"
+      ],
+      "clinical_term": "手部觸覺防禦與操作逃避 (Tactile Defensiveness Affecting Fine Motor)",
+      "clinical_description": "手掌對黏稠、顆粒或濕潤材質產生過度警覺或排斥反應，進而減少觸覺區辨經驗並逃避各類手部操作與美勞練習。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "FINE-009",
+      "domain": "精細動作",
+      "age_range_months": [12, 72],
+      "parent_colloquial_examples": [
+        "原本會拿湯匙吃飯跟拼樂高了，最近突然手一直抖拿不穩東西",
+        "拿水杯或積木常常無緣無故掉地上，感覺手部動作明顯退步"
+      ],
+      "keywords": [
+        "手會一直抖",
+        "拿東西常掉",
+        "精細動作退步",
+        "原本會拿湯匙變不會",
+        "手突然沒力",
+        "手部功能倒退"
+      ],
+      "clinical_term": "手部精細功能退化或意向性震顫 (Fine Motor Regression or Tremor)",
+      "clinical_description": "已習得之手部操作技能退步，或新發出現持續性手部震顫、物品頻頻滑落，需優先安排小兒神經科檢查。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "小兒神經科",
+        "復健科"
+      ]
+    },
+    {
+      "id": "COG-001",
+      "domain": "認知學習",
+      "age_range_months": [6, 24],
+      "parent_colloquial_examples": [
+        "十個月了玩具用小布蓋起來他就以為不見了，不會伸手掀開去找",
+        "按一下會唱歌發亮的玩具，他都不太會自己去按，對周遭東西沒什麼好奇心"
+      ],
+      "keywords": [
+        "東西蓋住就不找",
+        "不懂因果關係",
+        "不會玩按壓玩具",
+        "對周遭不好奇",
+        "認知反應慢"
+      ],
+      "clinical_term": "物體恆存與因果關係理解遲緩 (Object Permanence & Cause-Effect Delay)",
+      "clinical_description": "感覺動作期核心認知里程碑發展落後，對視覺遮蔽物之存在推論及自身動作產生環境回饋的連結能力較弱。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "臨床心理師",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "COG-002",
+      "domain": "認知學習",
+      "age_range_months": [18, 36],
+      "parent_colloquial_examples": [
+        "兩歲多了玩玩具只會拿起來敲地板或亂丟，不會假裝餵娃娃吃飯",
+        "不會推小車子假裝開車或玩辦家家酒，玩法看起來非常單調"
+      ],
+      "keywords": [
+        "不會假裝遊戲",
+        "不會玩辦家家酒",
+        "玩具只會拿來丟",
+        "不懂玩具怎麼玩",
+        "玩法很單調",
+        "只會敲玩具"
+      ],
+      "clinical_term": "功能性遊戲與象徵性遊戲缺損 (Deficit in Functional & Pretend Play)",
+      "clinical_description": "2 歲前後未能依物品社會功能進行操作（如用電話講話、推車）或發展假想扮演遊戲（Symbolic Play），反映表徵認知與想像能力不足。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "復健科",
+        "臨床心理師"
+      ]
+    },
+    {
+      "id": "COG-003",
+      "domain": "認知學習",
+      "age_range_months": [24, 48],
+      "parent_colloquial_examples": [
+        "快三歲了紅黃藍基本顏色還是分不清楚，大跟小也常指錯",
+        "一樣的動物或水果圖卡叫他配對放一起，他都沒辦法分辨"
+      ],
+      "keywords": [
+        "顏色分不清楚",
+        "形狀配對不會",
+        "大小分不出來",
+        "不會分類",
+        "認知落後",
+        "圖卡配對困難"
+      ],
+      "clinical_term": "基本概念配對與分類能力遲緩 (Delayed Matching, Sorting & Concept Formation)",
+      "clinical_description": "對視覺屬性（顏色、大小、形狀）及生活物件類別的辨識、配對與歸納整理能力顯著落後於同齡常模。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "臨床心理師",
+        "特教老師"
+      ]
+    },
+    {
+      "id": "COG-004",
+      "domain": "認知學習",
+      "age_range_months": [30, 60],
+      "parent_colloquial_examples": [
+        "完全坐不住，玩任何玩具都撐不到兩分鐘就換下一個",
+        "帶他看繪本聽不到三頁就跑走，動來動去像裝了馬達停不下來"
+      ],
+      "keywords": [
+        "坐不住",
+        "專注力很差",
+        "很容易分心",
+        "三分鐘熱度",
+        "動來動去停不下來",
+        "沒辦法專心",
+        "聽故事一直跑走"
+      ],
+      "clinical_term": "持續性注意力不足與過動衝動特質 (Short Attention Span & Hyperactivity Traits)",
+      "clinical_description": "靜態或結構化任務之持續專注時間明顯低於同齡水準，易受無關環境刺激干擾並伴隨過度活動量。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "復健科",
+        "臨床心理師"
+      ]
+    },
+    {
+      "id": "COG-005",
+      "domain": "認知學習",
+      "age_range_months": [36, 72],
+      "parent_colloquial_examples": [
+        "四歲多了會背 1 到 10，可是叫他點數三顆糖果給我卻數錯",
+        "四五片的簡單拼圖就拼不起來，上下左右方位常常搞混"
+      ],
+      "keywords": [
+        "不會數數",
+        "點數對不上",
+        "不會拼拼圖",
+        "空間感很差",
+        "上下左右搞混",
+        "數概念弱",
+        "仿畫圖形困難"
+      ],
+      "clinical_term": "數概念與視知覺空間建構困難 (Pre-math & Visuospatial Construction Delay)",
+      "clinical_description": "缺乏一對一對應點數概念（僅機械唱數），且於圖形整合、整體與部分關係及空間方位判斷表現明顯偏弱。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "臨床心理師",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "COG-006",
+      "domain": "認知學習",
+      "age_range_months": [36, 72],
+      "parent_colloquial_examples": [
+        "剛交代先把水壺放好再去洗手，他走到一半就完全忘記要幹嘛",
+        "同樣的生活規矩講過幾十遍了還是一直忘記，記性好像特別差"
+      ],
+      "keywords": [
+        "記不住",
+        "講過馬上忘",
+        "兩個指令記不得",
+        "記性很差",
+        "不會照順序做",
+        "生活常規學很久"
+      ],
+      "clinical_term": "工作記憶與序列指令執行困難 (Working Memory & Sequencing Deficit)",
+      "clinical_description": "短期訊息暫存與多步驟序列執行（2–3 個連續步驟）容量受限，影響日常常規建立與團體指令跟隨。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "臨床心理師",
+        "語言治療師 (ST)"
+      ]
+    },
+    {
+      "id": "COG-007",
+      "domain": "認知學習",
+      "age_range_months": [36, 72],
+      "parent_colloquial_examples": [
+        "積木卡住或瓶蓋打不開不會想別的辦法，當場就大哭放棄",
+        "做事情很固執沒有彈性，只要流程跟平常不一樣就崩潰沒辦法變通"
+      ],
+      "keywords": [
+        "遇困難只會哭",
+        "不會想辦法解決",
+        "很固執不能改",
+        "沒有彈性",
+        "換路線就崩潰",
+        "卡關不會變通"
+      ],
+      "clinical_term": "執行功能與認知彈性不足 (Executive Function & Cognitive Inflexibility)",
+      "clinical_description": "在面臨障礙時缺乏替代策略試誤能力（問題解決力弱），或呈現高度認知僵化、無法順利切換規則與行程。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "臨床心理師",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "COG-008",
+      "domain": "認知學習",
+      "age_range_months": [48, 72],
+      "parent_colloquial_examples": [
+        "已經要上大班了還是認不得自己的名字跟常見符號",
+        "問他為什麼下雨要撐傘這種簡單問題都答不出來，邏輯推理比同學慢很多"
+      ],
+      "keywords": [
+        "認字很慢",
+        "注音符號學不會",
+        "不懂為什麼",
+        "邏輯推理差",
+        "聽不懂故事因果",
+        "學前準備落後"
+      ],
+      "clinical_term": "學前讀寫萌發與抽象推理遲緩 (Pre-literacy & Abstract Reasoning Delay)",
+      "clinical_description": "5 歲前後在文字符號辨識、音韻覺識、社會常識因果推理與問題理解能力上落後，需評估入小學前之認知準備度。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "復健科",
+        "臨床心理師"
+      ]
+    },
+    {
+      "id": "COG-009",
+      "domain": "認知學習",
+      "age_range_months": [12, 72],
+      "parent_colloquial_examples": [
+        "原本都會的生活認知突然大幅退步，變得好像聽不懂人話反應變慢",
+        "最近常常突然眼神呆滯放空幾秒鐘，怎麼叫他都叫不醒像斷片一樣"
+      ],
+      "keywords": [
+        "認知倒退",
+        "原本懂現在變傻",
+        "一直發呆失神",
+        "眼神呆滯叫不醒",
+        "學習能力突然退步",
+        "像斷片一樣"
+      ],
+      "clinical_term": "認知功能退化或疑似失神發作警訊 (Cognitive Regression / Absence-like Episodes)",
+      "clinical_description": "出現原本已具備之認知理解能力衰退，或反覆短暫意識失神（叫喚無反應、動作突然中斷），屬高風險神經科評估紅旗。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "小兒神經科",
+        "兒童心智科"
+      ]
+    },
+    {
+      "id": "SOC-001",
+      "domain": "社會情緒與互動",
+      "age_range_months": [9, 48],
+      "parent_colloquial_examples": [
+        "叫他名字常常沒反應，好像活在自己的世界裡",
+        "我手指給他看天上的飛機，他都不會順著我指的方向看，也不會回頭看我"
+      ],
+      "keywords": [
+        "叫名字沒反應",
+        "叫他名字常常沒反應",
+        "叫他名字沒反應",
+        "叫都不理",
+        "喚名沒反應",
+        "不看大人指的地方",
+        "活在自己世界",
+        "共同注意力差"
+      ],
+      "clinical_term": "共同注意力缺損與喚名無反應 (Joint Attention Deficit & Lack of Response to Name)",
+      "clinical_description": "對照顧者呼喚姓名反應極低，且缺乏與他人透過眼神追隨或手指指示共同關注同一物體／事件之共享注意力（Joint Attention），為核心社交互動警訊。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "兒童心智科",
+        "小兒神經科",
+        "臨床心理師"
+      ]
+    },
+    {
+      "id": "SOC-002",
+      "domain": "社會情緒與互動",
+      "age_range_months": [6, 48],
+      "parent_colloquial_examples": [
+        "平常很少看人的眼睛，抱著他講話眼神總是故意飄開躲避",
+        "從小大人怎麼逗他都不太會回應笑，眼神完全對不到"
+      ],
+      "keywords": [
+        "不看人眼睛",
+        "沒有眼神接觸",
+        "無眼神接觸",
+        "眼神飄開",
+        "迴避視線",
+        "不會對人笑",
+        "眼神對不到"
+      ],
+      "clinical_term": "眼神接觸迴避與社會性微笑缺損 (Poor Eye Contact & Social Smiling Deficit)",
+      "clinical_description": "於社交互動中顯著缺乏視線注視、眼神飄移閃避，或 6 個月後仍極少出現社會性微笑與表情呼應，需優先轉介發展評估。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "兒童心智科",
+        "小兒神經科",
+        "臨床心理師"
+      ]
+    },
+    {
+      "id": "SOC-003",
+      "domain": "社會情緒與互動",
+      "age_range_months": [18, 72],
+      "parent_colloquial_examples": [
+        "玩小汽車都不正常推著跑，只喜歡翻過來一直轉輪子看",
+        "喜歡把所有玩具排成一長排，或是興奮的時候一直原地轉圈圈、拍手"
+      ],
+      "keywords": [
+        "轉輪子",
+        "一直轉輪子",
+        "玩具排成一排",
+        "重複刻板動作",
+        "一直轉圈圈",
+        "反覆開關門",
+        "拍手晃身體",
+        "看手指晃"
+      ],
+      "clinical_term": "重複刻板動作與侷限執著行為 (Repetitive Stereotyped Behaviors & Restricted Interests)",
+      "clinical_description": "出現非功能性物品操作（如持續轉動車輪、排列物件）、反覆特定感官刺激動作（拍手、晃動手指、原地旋轉），屬早期社交發展重要警訊。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "兒童心智科",
+        "小兒神經科",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "SOC-004",
+      "domain": "社會情緒與互動",
+      "age_range_months": [18, 60],
+      "parent_colloquial_examples": [
+        "帶去公園或幼兒園完全不跟其他小朋友玩，只自己躲在角落玩自己的",
+        "別的小孩靠近想一起玩，他就馬上走開或把對方當空氣一樣不理"
+      ],
+      "keywords": [
+        "不跟小朋友玩",
+        "都自己玩自己的",
+        "怕其他小孩",
+        "不合群",
+        "不會輪流等待",
+        "跟同齡沒互動",
+        "躲在角落"
+      ],
+      "clinical_term": "同儕社交互動意願低與社交退縮 (Low Peer Interaction & Social Withdrawal)",
+      "clinical_description": "持續缺乏與同齡兒童分享、輪流或合作遊戲的動機與技巧，長期停留於孤立遊戲或對他人接近表現明顯退縮。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "臨床心理師",
+        "社工師"
+      ]
+    },
+    {
+      "id": "SOC-005",
+      "domain": "社會情緒與互動",
+      "age_range_months": [24, 72],
+      "parent_colloquial_examples": [
+        "稍微有一點點不如意就尖叫大哭崩潰，怎麼安撫都停不下來",
+        "挫折忍受度超級低，情緒上來會躺在地上打滾甚至生氣撞頭"
+      ],
+      "keywords": [
+        "情緒失控",
+        "哭鬧停不下來",
+        "挫折忍受度低",
+        "生氣會撞頭",
+        "尖叫崩潰",
+        "很難安撫",
+        "脾氣非常暴躁"
+      ],
+      "clinical_term": "情緒調節困難與極端挫折反應 (Emotional Dysregulation & Severe Tantrums)",
+      "clinical_description": "負向情緒引發門檻低、強度極高且持續時間過長，自我安撫與接受大人安撫轉換之情緒調節能力顯著落後同齡。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "臨床心理師",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "SOC-006",
+      "domain": "社會情緒與互動",
+      "age_range_months": [24, 72],
+      "parent_colloquial_examples": [
+        "去幼兒園已經半年了每天早上一離開媽媽還是大哭到吐",
+        "出門一定要走固定的同一條路，只要換路走或東西擺法改變就大哭"
+      ],
+      "keywords": [
+        "分離焦慮",
+        "離不開媽媽",
+        "去幼兒園大哭",
+        "堅持固定路線",
+        "一定要照順序",
+        "不能換東西",
+        "很沒安全感"
+      ],
+      "clinical_term": "過度分離焦慮與環境秩序固執 (Severe Separation Anxiety & Environmental Rigidity)",
+      "clinical_description": "對與主要照顧者分離或日常路線、擺設及流程之微小變動產生過度恐慌與抗拒，難以透過口頭安撫適應新情境。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "臨床心理師"
+      ]
+    },
+    {
+      "id": "SOC-007",
+      "domain": "社會情緒與互動",
+      "age_range_months": [18, 72],
+      "parent_colloquial_examples": [
+        "聽到吹風機、吸塵器或大聲一點的音樂就死命摀住耳朵崩潰大哭",
+        "對某些食物口感極度抗拒會乾嘔，或是平常特別喜歡大力撞牆壁跟咬東西"
+      ],
+      "keywords": [
+        "怕吵摀耳朵",
+        "對聲音很敏感",
+        "討厭特定食物口感",
+        "喜歡撞東西",
+        "一直咬東西",
+        "感覺統合失調",
+        "痛覺好像不敏感"
+      ],
+      "clinical_term": "感官調節異常：過度敏感或感官尋求 (Sensory Modulation Disorder: Over-responsivity / Seeking)",
+      "clinical_description": "對聽覺、味覺或前庭本體感覺刺激呈現過度防禦反應，或相反地過度尋求高強度碰撞與咀嚼刺激以維持警醒度。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "復健科",
+        "職能治療師 (OT)",
+        "兒童心智科"
+      ]
+    },
+    {
+      "id": "SOC-008",
+      "domain": "社會情緒與互動",
+      "age_range_months": [30, 72],
+      "parent_colloquial_examples": [
+        "想要同學的玩具不會用講的，手腳很快直接推人、打人或咬人",
+        "幼兒園老師常反應他在團體裡衝動控制不住，一直去搶別人的東西"
+      ],
+      "keywords": [
+        "會打人",
+        "動手推同學",
+        "會咬人",
+        "愛搶玩具",
+        "衝動控制不住",
+        "手腳很快",
+        "不懂社交界線"
+      ],
+      "clinical_term": "社交衝動控制困難與攻擊替代溝通行為 (Impulse Control Deficit & Peer Aggression)",
+      "clinical_description": "在社交互動受挫或表達需求時缺乏抑制能力與替代語言策略，常以推擠、搶奪或咬人等肢體攻擊行為回應。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "臨床心理師",
+        "職能治療師 (OT)"
+      ]
+    },
+    {
+      "id": "SOC-009",
+      "domain": "社會情緒與互動",
+      "age_range_months": [36, 72],
+      "parent_colloquial_examples": [
+        "完全不會看大人臉色，別人跌倒在哭他不但沒反應有時候還笑出來",
+        "看不懂別人已經生氣或難過了，常做出讓別人不舒服的事還不知道"
+      ],
+      "keywords": [
+        "不會看臉色",
+        "別人哭沒感覺",
+        "沒有同理心",
+        "看不懂表情",
+        "不知道別人不高興",
+        "不懂察言觀色"
+      ],
+      "clinical_term": "情緒辨識與心智理論發展遲緩 (Delayed Emotion Recognition & Theory of Mind)",
+      "clinical_description": "對他人臉部表情、語氣線索與心理意圖的解讀能力較弱，難以站在他人立場理解情緒反應並做出適切同理回應。",
+      "red_flag": false,
+      "recommended_specialist": [
+        "兒童心智科",
+        "臨床心理師"
+      ]
+    },
+    {
+      "id": "SOC-010",
+      "domain": "社會情緒與互動",
+      "age_range_months": [12, 72],
+      "parent_colloquial_examples": [
+        "以前很愛笑也很黏人，這幾個月突然變得很孤僻封閉完全不理家人",
+        "情緒焦躁的時候會用力把自己的頭往牆壁撞，甚至咬傷自己的手臂"
+      ],
+      "keywords": [
+        "社交倒退",
+        "突然變得孤僻",
+        "原本愛笑現在封閉",
+        "會咬傷自己",
+        "用力撞頭自傷",
+        "互動能力退步"
+      ],
+      "clinical_term": "社會互動技能退化與自傷風險警訊 (Social Regression & Self-Injurious Behavior)",
+      "clinical_description": "先前已建立之眼神互動、依附親近與溝通微笑出現明顯退縮喪失，或伴隨具傷害性之自傷行為，需立即轉介專科醫師評估。",
+      "red_flag": true,
+      "recommended_specialist": [
+        "兒童心智科",
+        "小兒神經科"
+      ]
+    }
+  ]
+}

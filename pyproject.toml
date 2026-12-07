@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tendercare-ai"
+version = "1.0.0"
+description = "Offline-first 0-6 early-intervention pediatric assistant: parent symptom translator, PII-redacted report parser, 5-day home play planner, and local RAG skill for any AI agent."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "TenderCare-AI Contributors"}
+]
+keywords = [
+    "early-intervention",
+    "pediatrics",
+    "ai-agent",
+    "agent-skill",
+    "rag",
+    "privacy-first",
+    "pii-redaction",
+    "traditional-chinese",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.scripts]
+tendercare = "tendercare.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tendercare = ["prompts/*.json"]

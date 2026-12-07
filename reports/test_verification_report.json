@@ -1,0 +1,722 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-04T08:20:09.551109+00:00",
+  "project": "TenderCare-AI",
+  "task_id": "T03",
+  "unittest_summary": {
+    "command": "python -m unittest discover -s tests -v",
+    "exit_code": 0,
+    "tests_run": 44,
+    "passed": true,
+    "wall_time_ms": 1639.603
+  },
+  "metrics": {
+    "colloquial_cases_total": 30,
+    "colloquial_domain_hits": 30,
+    "domain_hit_rate": 1.0,
+    "domain_breakdown": {
+      "語言溝通": {
+        "total": 6,
+        "hits": 6,
+        "hit_rate": 1.0
+      },
+      "粗大動作": {
+        "total": 6,
+        "hits": 6,
+        "hit_rate": 1.0
+      },
+      "精細動作": {
+        "total": 6,
+        "hits": 6,
+        "hit_rate": 1.0
+      },
+      "認知學習": {
+        "total": 6,
+        "hits": 6,
+        "hit_rate": 1.0
+      },
+      "社會情緒與互動": {
+        "total": 6,
+        "hits": 6,
+        "hit_rate": 1.0
+      }
+    },
+    "red_flag_cases_expected": 14,
+    "red_flag_cases_recalled": 14,
+    "red_flag_recall": 1.0,
+    "red_flag_false_positives": 0,
+    "banned_phrase_leaks": 0,
+    "report_cases_total": 5,
+    "pii_tokens_total": 26,
+    "pii_tokens_redacted": 26,
+    "pii_redaction_rate": 1.0,
+    "five_day_plan_total_checked": 41,
+    "five_day_plan_valid_count": 41,
+    "five_day_plan_completeness_rate": 1.0,
+    "edge_cases_total": 6,
+    "edge_cases_passed": 6,
+    "latency_samples": 41,
+    "mean_latency_ms": 0.977,
+    "p95_latency_ms": 1.137,
+    "max_latency_ms": 3.498
+  },
+  "acceptance_gates": {
+    "unittest_count_ge_35": true,
+    "domain_hit_rate_ge_85pct": true,
+    "red_flag_recall_eq_100pct": true,
+    "banned_phrase_leaks_eq_0": true,
+    "pii_redaction_rate_eq_100pct": true,
+    "five_day_plan_completeness_eq_100pct": true,
+    "edge_cases_no_crash_valid_json": true
+  },
+  "colloquial_case_results": [
+    {
+      "id": "PC-01",
+      "age_months": 28,
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "detected_domains": [
+        "語言溝通"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 3.498
+    },
+    {
+      "id": "PC-02",
+      "age_months": 20,
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "detected_domains": [
+        "語言溝通"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.137
+    },
+    {
+      "id": "PC-03",
+      "age_months": 14,
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "detected_domains": [
+        "語言溝通"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.045
+    },
+    {
+      "id": "PC-04",
+      "age_months": 32,
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "detected_domains": [
+        "語言溝通"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.007
+    },
+    {
+      "id": "PC-05",
+      "age_months": 42,
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "detected_domains": [
+        "語言溝通"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.014
+    },
+    {
+      "id": "PC-06",
+      "age_months": 30,
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "detected_domains": [
+        "語言溝通"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.037
+    },
+    {
+      "id": "PC-07",
+      "age_months": 8,
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "detected_domains": [
+        "粗大動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.02
+    },
+    {
+      "id": "PC-08",
+      "age_months": 10,
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "detected_domains": [
+        "粗大動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.011
+    },
+    {
+      "id": "PC-09",
+      "age_months": 20,
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "detected_domains": [
+        "粗大動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.995
+    },
+    {
+      "id": "PC-10",
+      "age_months": 30,
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "detected_domains": [
+        "粗大動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.984
+    },
+    {
+      "id": "PC-11",
+      "age_months": 34,
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "detected_domains": [
+        "粗大動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.012
+    },
+    {
+      "id": "PC-12",
+      "age_months": 48,
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "detected_domains": [
+        "粗大動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.992
+    },
+    {
+      "id": "PC-13",
+      "age_months": 7,
+      "expected_domains": [
+        "精細動作"
+      ],
+      "detected_domains": [
+        "精細動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.02
+    },
+    {
+      "id": "PC-14",
+      "age_months": 15,
+      "expected_domains": [
+        "精細動作"
+      ],
+      "detected_domains": [
+        "精細動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.991
+    },
+    {
+      "id": "PC-15",
+      "age_months": 26,
+      "expected_domains": [
+        "精細動作"
+      ],
+      "detected_domains": [
+        "精細動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.978
+    },
+    {
+      "id": "PC-16",
+      "age_months": 33,
+      "expected_domains": [
+        "精細動作"
+      ],
+      "detected_domains": [
+        "精細動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.98
+    },
+    {
+      "id": "PC-17",
+      "age_months": 46,
+      "expected_domains": [
+        "精細動作"
+      ],
+      "detected_domains": [
+        "精細動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.057
+    },
+    {
+      "id": "PC-18",
+      "age_months": 52,
+      "expected_domains": [
+        "精細動作"
+      ],
+      "detected_domains": [
+        "精細動作"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.03
+    },
+    {
+      "id": "PC-19",
+      "age_months": 12,
+      "expected_domains": [
+        "認知學習"
+      ],
+      "detected_domains": [
+        "認知學習"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.999
+    },
+    {
+      "id": "PC-20",
+      "age_months": 27,
+      "expected_domains": [
+        "認知學習"
+      ],
+      "detected_domains": [
+        "認知學習"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.003
+    },
+    {
+      "id": "PC-21",
+      "age_months": 36,
+      "expected_domains": [
+        "認知學習"
+      ],
+      "detected_domains": [
+        "認知學習"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.974
+    },
+    {
+      "id": "PC-22",
+      "age_months": 42,
+      "expected_domains": [
+        "認知學習"
+      ],
+      "detected_domains": [
+        "認知學習"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.019
+    },
+    {
+      "id": "PC-23",
+      "age_months": 48,
+      "expected_domains": [
+        "認知學習"
+      ],
+      "detected_domains": [
+        "認知學習"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.991
+    },
+    {
+      "id": "PC-24",
+      "age_months": 40,
+      "expected_domains": [
+        "認知學習"
+      ],
+      "detected_domains": [
+        "認知學習"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.991
+    },
+    {
+      "id": "PC-25",
+      "age_months": 22,
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "detected_domains": [
+        "社會情緒與互動"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.995
+    },
+    {
+      "id": "PC-26",
+      "age_months": 18,
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "detected_domains": [
+        "社會情緒與互動"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.981
+    },
+    {
+      "id": "PC-27",
+      "age_months": 30,
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "detected_domains": [
+        "社會情緒與互動"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 1.006
+    },
+    {
+      "id": "PC-28",
+      "age_months": 38,
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "detected_domains": [
+        "社會情緒與互動"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.974
+    },
+    {
+      "id": "PC-29",
+      "age_months": 45,
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "detected_domains": [
+        "社會情緒與互動"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": false,
+      "detected_red_flag": false,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.997
+    },
+    {
+      "id": "PC-30",
+      "age_months": 36,
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "detected_domains": [
+        "社會情緒與互動"
+      ],
+      "domain_hit": true,
+      "expect_red_flag": true,
+      "detected_red_flag": true,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.989
+    }
+  ],
+  "report_case_results": [
+    {
+      "id": "RPT-01",
+      "assessment_date": "2025-03-15",
+      "expected_date": "2025-03-15",
+      "detected_domains": [
+        "語言溝通",
+        "精細動作",
+        "認知學習"
+      ],
+      "recommended_therapies": [
+        "語言治療 (ST)",
+        "職能治療 (OT)"
+      ],
+      "pii_tokens_checked": 5,
+      "pii_leaked": [],
+      "pii_redacted_count_reported": 5,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.594
+    },
+    {
+      "id": "RPT-02",
+      "assessment_date": "2025-02-18",
+      "expected_date": "2025-02-18",
+      "detected_domains": [
+        "語言溝通",
+        "粗大動作",
+        "精細動作",
+        "社會情緒與互動"
+      ],
+      "recommended_therapies": [
+        "語言治療 (ST)",
+        "職能治療 (OT)",
+        "物理治療 (PT)"
+      ],
+      "pii_tokens_checked": 5,
+      "pii_leaked": [],
+      "pii_redacted_count_reported": 5,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.226
+    },
+    {
+      "id": "RPT-03",
+      "assessment_date": "2024-11-20",
+      "expected_date": "2024-11-20",
+      "detected_domains": [
+        "精細動作",
+        "認知學習",
+        "社會情緒與互動"
+      ],
+      "recommended_therapies": [
+        "職能治療 (OT)",
+        "心理/行為治療"
+      ],
+      "pii_tokens_checked": 5,
+      "pii_leaked": [],
+      "pii_redacted_count_reported": 5,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.403
+    },
+    {
+      "id": "RPT-04",
+      "assessment_date": "2024-12-05",
+      "expected_date": "2024-12-05",
+      "detected_domains": [
+        "語言溝通",
+        "粗大動作"
+      ],
+      "recommended_therapies": [
+        "語言治療 (ST)",
+        "物理治療 (PT)"
+      ],
+      "pii_tokens_checked": 5,
+      "pii_leaked": [],
+      "pii_redacted_count_reported": 5,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.392
+    },
+    {
+      "id": "RPT-05",
+      "assessment_date": "2025-01-09",
+      "expected_date": "2025-01-09",
+      "detected_domains": [
+        "語言溝通",
+        "粗大動作",
+        "精細動作",
+        "認知學習",
+        "社會情緒與互動"
+      ],
+      "recommended_therapies": [
+        "語言治療 (ST)",
+        "職能治療 (OT)",
+        "物理治療 (PT)"
+      ],
+      "pii_tokens_checked": 6,
+      "pii_leaked": [],
+      "pii_redacted_count_reported": 6,
+      "plan_valid": true,
+      "banned_leaks": [],
+      "latency_ms": 0.232
+    }
+  ],
+  "edge_case_results": [
+    {
+      "id": "EDGE-01",
+      "label": "empty_string",
+      "input_chars": 0,
+      "age_months": 24,
+      "plan_valid": true,
+      "banned_phrases_removed": 0,
+      "banned_leaks": [],
+      "latency_ms": 0.125
+    },
+    {
+      "id": "EDGE-02",
+      "label": "long_5000_char_gibberish",
+      "input_chars": 5004,
+      "age_months": 36,
+      "plan_valid": true,
+      "banned_phrases_removed": 0,
+      "banned_leaks": [],
+      "latency_ms": 2.181
+    },
+    {
+      "id": "EDGE-03",
+      "label": "negative_age_months",
+      "input_chars": 19,
+      "age_months": -5,
+      "plan_valid": true,
+      "banned_phrases_removed": 0,
+      "banned_leaks": [],
+      "latency_ms": 0.94
+    },
+    {
+      "id": "EDGE-04",
+      "label": "huge_age_months",
+      "input_chars": 21,
+      "age_months": 999,
+      "plan_valid": true,
+      "banned_phrases_removed": 0,
+      "banned_leaks": [],
+      "latency_ms": 0.958
+    },
+    {
+      "id": "EDGE-05",
+      "label": "multiple_banned_phrases_in_input",
+      "input_chars": 82,
+      "age_months": 38,
+      "plan_valid": true,
+      "banned_phrases_removed": 38,
+      "banned_leaks": [],
+      "latency_ms": 1.081
+    },
+    {
+      "id": "EDGE-06",
+      "label": "punctuation_and_whitespace_only",
+      "input_chars": 22,
+      "age_months": 18,
+      "plan_valid": true,
+      "banned_phrases_removed": 0,
+      "banned_leaks": [],
+      "latency_ms": 0.193
+    }
+  ]
+}

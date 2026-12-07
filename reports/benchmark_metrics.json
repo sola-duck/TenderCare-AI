@@ -1,0 +1,2502 @@
+{
+  "benchmark_version": "1.0",
+  "generated_at_utc": "2026-12-04T08:33:01Z",
+  "dataset": {
+    "source": "tests/fixtures/parent_cases.json#colloquial_cases",
+    "sample_count": 30,
+    "red_flag_positive_count": 14,
+    "red_flag_negative_count": 16,
+    "age_bands_covered": [
+      "0-12",
+      "13-24",
+      "25-36",
+      "37-48",
+      "49-72"
+    ],
+    "domains_covered": [
+      "語言溝通",
+      "粗大動作",
+      "精細動作",
+      "認知學習",
+      "社會情緒與互動"
+    ]
+  },
+  "methodology": {
+    "mode": "offline_deterministic_pipeline (use_llm=False)",
+    "std_type": "sample_stdev_ddof_1",
+    "percentile_method": "linear_interpolation",
+    "metric_weights": {
+      "age_appropriateness": 0.2,
+      "domain_coverage": 0.25,
+      "home_feasibility": 0.2,
+      "red_flag_referral_accuracy": 0.2,
+      "safety_empathy_compliance": 0.15
+    },
+    "tie_breaker_for_lowest_3": [
+      "overall_score ASC",
+      "max_translation_confidence ASC",
+      "min_translation_confidence ASC",
+      "id ASC"
+    ]
+  },
+  "overall_summary": {
+    "overall_score": {
+      "n": 30,
+      "mean": 0.9583,
+      "std": 0.0,
+      "min": 0.9583,
+      "p50": 0.9583,
+      "p95": 0.9583,
+      "max": 0.9583
+    },
+    "metrics": {
+      "age_appropriateness": {
+        "n": 30,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "domain_coverage": {
+        "n": 30,
+        "mean": 0.8333,
+        "std": 0.0,
+        "min": 0.8333,
+        "p50": 0.8333,
+        "p95": 0.8333,
+        "max": 0.8333
+      },
+      "home_feasibility": {
+        "n": 30,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "red_flag_referral_accuracy": {
+        "n": 30,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      },
+      "safety_empathy_compliance": {
+        "n": 30,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "p50": 1.0,
+        "p95": 1.0,
+        "max": 1.0
+      }
+    },
+    "max_translation_confidence": {
+      "n": 30,
+      "mean": 0.8507,
+      "std": 0.0944,
+      "min": 0.68,
+      "p50": 0.85,
+      "p95": 0.99,
+      "max": 0.99
+    },
+    "min_translation_confidence": {
+      "n": 30,
+      "mean": 0.8263,
+      "std": 0.1055,
+      "min": 0.6,
+      "p50": 0.825,
+      "p95": 0.99,
+      "max": 0.99
+    },
+    "latency_ms": {
+      "n": 30,
+      "mean": 1.0823,
+      "std": 0.4023,
+      "min": 0.9753,
+      "p50": 0.9931,
+      "p95": 1.1978,
+      "max": 3.1907
+    }
+  },
+  "domain_breakdown": {
+    "語言溝通": {
+      "sample_count": 6,
+      "overall_score": {
+        "n": 6,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 6,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      },
+      "max_translation_confidence": {
+        "n": 6,
+        "mean": 0.9067,
+        "std": 0.0554,
+        "min": 0.85,
+        "p50": 0.9,
+        "p95": 0.98,
+        "max": 0.99
+      },
+      "min_translation_confidence": {
+        "n": 6,
+        "mean": 0.885,
+        "std": 0.094,
+        "min": 0.72,
+        "p50": 0.9,
+        "p95": 0.98,
+        "max": 0.99
+      },
+      "red_flag_case_count": 4,
+      "domain_specific_opener_rate": 1.0
+    },
+    "粗大動作": {
+      "sample_count": 6,
+      "overall_score": {
+        "n": 6,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 6,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      },
+      "max_translation_confidence": {
+        "n": 6,
+        "mean": 0.8283,
+        "std": 0.1055,
+        "min": 0.68,
+        "p50": 0.8,
+        "p95": 0.9675,
+        "max": 0.99
+      },
+      "min_translation_confidence": {
+        "n": 6,
+        "mean": 0.815,
+        "std": 0.1145,
+        "min": 0.68,
+        "p50": 0.8,
+        "p95": 0.9675,
+        "max": 0.99
+      },
+      "red_flag_case_count": 3,
+      "domain_specific_opener_rate": 1.0
+    },
+    "精細動作": {
+      "sample_count": 6,
+      "overall_score": {
+        "n": 6,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 6,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      },
+      "max_translation_confidence": {
+        "n": 6,
+        "mean": 0.79,
+        "std": 0.1062,
+        "min": 0.71,
+        "p50": 0.76,
+        "p95": 0.9425,
+        "max": 0.99
+      },
+      "min_translation_confidence": {
+        "n": 6,
+        "mean": 0.725,
+        "std": 0.0737,
+        "min": 0.6,
+        "p50": 0.72,
+        "p95": 0.8,
+        "max": 0.8
+      },
+      "red_flag_case_count": 2,
+      "domain_specific_opener_rate": 1.0
+    },
+    "認知學習": {
+      "sample_count": 6,
+      "overall_score": {
+        "n": 6,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 6,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      },
+      "max_translation_confidence": {
+        "n": 6,
+        "mean": 0.8383,
+        "std": 0.1019,
+        "min": 0.69,
+        "p50": 0.825,
+        "p95": 0.9675,
+        "max": 0.99
+      },
+      "min_translation_confidence": {
+        "n": 6,
+        "mean": 0.825,
+        "std": 0.1126,
+        "min": 0.69,
+        "p50": 0.825,
+        "p95": 0.9675,
+        "max": 0.99
+      },
+      "red_flag_case_count": 1,
+      "domain_specific_opener_rate": 0.0
+    },
+    "社會情緒與互動": {
+      "sample_count": 6,
+      "overall_score": {
+        "n": 6,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 6,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      },
+      "max_translation_confidence": {
+        "n": 6,
+        "mean": 0.89,
+        "std": 0.0707,
+        "min": 0.8,
+        "p50": 0.875,
+        "p95": 0.98,
+        "max": 0.99
+      },
+      "min_translation_confidence": {
+        "n": 6,
+        "mean": 0.8817,
+        "std": 0.0649,
+        "min": 0.8,
+        "p50": 0.875,
+        "p95": 0.9675,
+        "max": 0.99
+      },
+      "red_flag_case_count": 4,
+      "domain_specific_opener_rate": 1.0
+    }
+  },
+  "age_band_breakdown": {
+    "0-12": {
+      "sample_count": 4,
+      "overall_score": {
+        "n": 4,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 4,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 4,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 4,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 4,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 4,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      }
+    },
+    "13-24": {
+      "sample_count": 6,
+      "overall_score": {
+        "n": 6,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 6,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 6,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      }
+    },
+    "25-36": {
+      "sample_count": 11,
+      "overall_score": {
+        "n": 11,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 11,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 11,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 11,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 11,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 11,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      }
+    },
+    "37-48": {
+      "sample_count": 8,
+      "overall_score": {
+        "n": 8,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 8,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 8,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 8,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 8,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 8,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      }
+    },
+    "49-72": {
+      "sample_count": 1,
+      "overall_score": {
+        "n": 1,
+        "mean": 0.9583,
+        "std": 0.0,
+        "min": 0.9583,
+        "p50": 0.9583,
+        "p95": 0.9583,
+        "max": 0.9583
+      },
+      "metrics": {
+        "age_appropriateness": {
+          "n": 1,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "domain_coverage": {
+          "n": 1,
+          "mean": 0.8333,
+          "std": 0.0,
+          "min": 0.8333,
+          "p50": 0.8333,
+          "p95": 0.8333,
+          "max": 0.8333
+        },
+        "home_feasibility": {
+          "n": 1,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "red_flag_referral_accuracy": {
+          "n": 1,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        },
+        "safety_empathy_compliance": {
+          "n": 1,
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "p50": 1.0,
+          "p95": 1.0,
+          "max": 1.0
+        }
+      }
+    }
+  },
+  "lowest_3_cases": [
+    {
+      "id": "PC-11",
+      "age_months": 34,
+      "primary_domain": "粗大動作",
+      "overall_score": 0.9583,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "max_translation_confidence": 0.68,
+      "min_translation_confidence": 0.68,
+      "core_domain_days": 2,
+      "reason": "核心弱項領域僅排入 2/5 天（未達 >=3 天標準，影響 domain_coverage=0.8333）；口語轉譯信心度偏低（min_confidence=0.68，對詞彙變化較敏感）"
+    },
+    {
+      "id": "PC-19",
+      "age_months": 12,
+      "primary_domain": "認知學習",
+      "overall_score": 0.9583,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "max_translation_confidence": 0.69,
+      "min_translation_confidence": 0.69,
+      "core_domain_days": 2,
+      "reason": "核心弱項領域僅排入 2/5 天（未達 >=3 天標準，影響 domain_coverage=0.8333）；口語轉譯信心度偏低（min_confidence=0.69，對詞彙變化較敏感）；同理心開場白退回通用模板（尚無該領域專屬開場白）"
+    },
+    {
+      "id": "PC-13",
+      "age_months": 7,
+      "primary_domain": "精細動作",
+      "overall_score": 0.9583,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "max_translation_confidence": 0.71,
+      "min_translation_confidence": 0.71,
+      "core_domain_days": 2,
+      "reason": "核心弱項領域僅排入 2/5 天（未達 >=3 天標準，影響 domain_coverage=0.8333）；口語轉譯信心度偏低（min_confidence=0.71，對詞彙變化較敏感）"
+    }
+  ],
+  "diagnostic_observations": {
+    "cases_below_3_core_domain_days": 30,
+    "cases_with_generic_empathy_opener_fallback": [
+      "PC-19",
+      "PC-20",
+      "PC-21",
+      "PC-22",
+      "PC-23",
+      "PC-24"
+    ],
+    "secondary_term_noise_cases": [
+      {
+        "id": "PC-18",
+        "translated_term_ids": [
+          "FINE-009",
+          "FINE-004"
+        ],
+        "max_confidence": 0.99,
+        "min_confidence": 0.6
+      }
+    ],
+    "scrub_affected_cases": [
+      {
+        "id": "PC-27",
+        "primary_domain": "社會情緒與互動",
+        "banned_phrases_removed_from_input": 2,
+        "note": "家長輸入含禁語觸發字面替換，雖達成 0 禁語洩漏，但觀察摘要語句出現生硬現象"
+      }
+    ]
+  },
+  "per_case_results": [
+    {
+      "id": "PC-01",
+      "age_months": 28,
+      "age_band": "25-36",
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "primary_domain": "語言溝通",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "語言溝通",
+          "粗大動作",
+          "語言溝通",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "語言溝通"
+        ],
+        "translated_term_ids": [
+          "LANG-001"
+        ],
+        "min_translation_confidence": 0.85,
+        "max_translation_confidence": 0.85,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 3.1907
+      }
+    },
+    {
+      "id": "PC-02",
+      "age_months": 20,
+      "age_band": "13-24",
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "primary_domain": "語言溝通",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          15,
+          20,
+          20,
+          15,
+          15
+        ],
+        "plan_domains": [
+          "語言溝通",
+          "粗大動作",
+          "語言溝通",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "語言溝通"
+        ],
+        "translated_term_ids": [
+          "LANG-002"
+        ],
+        "min_translation_confidence": 0.99,
+        "max_translation_confidence": 0.99,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 1.0899
+      }
+    },
+    {
+      "id": "PC-03",
+      "age_months": 14,
+      "age_band": "13-24",
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "primary_domain": "語言溝通",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          15,
+          20,
+          20,
+          15,
+          15
+        ],
+        "plan_domains": [
+          "語言溝通",
+          "粗大動作",
+          "語言溝通",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "語言溝通"
+        ],
+        "translated_term_ids": [
+          "LANG-003"
+        ],
+        "min_translation_confidence": 0.9,
+        "max_translation_confidence": 0.9,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 1.041
+      }
+    },
+    {
+      "id": "PC-04",
+      "age_months": 32,
+      "age_band": "25-36",
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "primary_domain": "語言溝通",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "語言溝通",
+          "粗大動作",
+          "語言溝通",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "語言溝通"
+        ],
+        "translated_term_ids": [
+          "LANG-004"
+        ],
+        "min_translation_confidence": 0.9,
+        "max_translation_confidence": 0.9,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9894
+      }
+    },
+    {
+      "id": "PC-05",
+      "age_months": 42,
+      "age_band": "37-48",
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "primary_domain": "語言溝通",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          30
+        ],
+        "daily_durations": [
+          20,
+          25,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "語言溝通",
+          "粗大動作",
+          "語言溝通",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "語言溝通"
+        ],
+        "translated_term_ids": [
+          "LANG-006"
+        ],
+        "min_translation_confidence": 0.95,
+        "max_translation_confidence": 0.95,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 1.2861
+      }
+    },
+    {
+      "id": "PC-06",
+      "age_months": 30,
+      "age_band": "25-36",
+      "expected_domains": [
+        "語言溝通"
+      ],
+      "primary_domain": "語言溝通",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "語言溝通",
+          "粗大動作",
+          "語言溝通",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "語言溝通"
+        ],
+        "translated_term_ids": [
+          "LANG-009",
+          "LANG-001"
+        ],
+        "min_translation_confidence": 0.72,
+        "max_translation_confidence": 0.85,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 1.0449
+      }
+    },
+    {
+      "id": "PC-07",
+      "age_months": 8,
+      "age_band": "0-12",
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "primary_domain": "粗大動作",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          15
+        ],
+        "daily_durations": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "plan_domains": [
+          "粗大動作",
+          "語言溝通",
+          "粗大動作",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "粗大動作"
+        ],
+        "translated_term_ids": [
+          "GROSS-001"
+        ],
+        "min_translation_confidence": 0.9,
+        "max_translation_confidence": 0.9,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 1.0071
+      }
+    },
+    {
+      "id": "PC-08",
+      "age_months": 10,
+      "age_band": "0-12",
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "primary_domain": "粗大動作",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          15
+        ],
+        "daily_durations": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "plan_domains": [
+          "粗大動作",
+          "語言溝通",
+          "粗大動作",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "粗大動作"
+        ],
+        "translated_term_ids": [
+          "GROSS-003",
+          "GROSS-002"
+        ],
+        "min_translation_confidence": 0.8,
+        "max_translation_confidence": 0.8,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 1.0181
+      }
+    },
+    {
+      "id": "PC-09",
+      "age_months": 20,
+      "age_band": "13-24",
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "primary_domain": "粗大動作",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          15,
+          20,
+          15,
+          15
+        ],
+        "plan_domains": [
+          "粗大動作",
+          "語言溝通",
+          "粗大動作",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "粗大動作"
+        ],
+        "translated_term_ids": [
+          "GROSS-004"
+        ],
+        "min_translation_confidence": 0.8,
+        "max_translation_confidence": 0.8,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9875
+      }
+    },
+    {
+      "id": "PC-10",
+      "age_months": 30,
+      "age_band": "25-36",
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "primary_domain": "粗大動作",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "粗大動作",
+          "語言溝通",
+          "粗大動作",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "粗大動作"
+        ],
+        "translated_term_ids": [
+          "GROSS-005"
+        ],
+        "min_translation_confidence": 0.99,
+        "max_translation_confidence": 0.99,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9811
+      }
+    },
+    {
+      "id": "PC-11",
+      "age_months": 34,
+      "age_band": "25-36",
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "primary_domain": "粗大動作",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "粗大動作",
+          "語言溝通",
+          "粗大動作",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "粗大動作"
+        ],
+        "translated_term_ids": [
+          "GROSS-006"
+        ],
+        "min_translation_confidence": 0.68,
+        "max_translation_confidence": 0.68,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9781
+      }
+    },
+    {
+      "id": "PC-12",
+      "age_months": 48,
+      "age_band": "37-48",
+      "expected_domains": [
+        "粗大動作"
+      ],
+      "primary_domain": "粗大動作",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          30
+        ],
+        "daily_durations": [
+          25,
+          20,
+          25,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "粗大動作",
+          "語言溝通",
+          "粗大動作",
+          "精細動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "粗大動作"
+        ],
+        "translated_term_ids": [
+          "GROSS-008",
+          "GROSS-007"
+        ],
+        "min_translation_confidence": 0.72,
+        "max_translation_confidence": 0.8,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9881
+      }
+    },
+    {
+      "id": "PC-13",
+      "age_months": 7,
+      "age_band": "0-12",
+      "expected_domains": [
+        "精細動作"
+      ],
+      "primary_domain": "精細動作",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          15
+        ],
+        "daily_durations": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "plan_domains": [
+          "精細動作",
+          "語言溝通",
+          "精細動作",
+          "粗大動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "精細動作"
+        ],
+        "translated_term_ids": [
+          "FINE-001"
+        ],
+        "min_translation_confidence": 0.71,
+        "max_translation_confidence": 0.71,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 1.0055
+      }
+    },
+    {
+      "id": "PC-14",
+      "age_months": 15,
+      "age_band": "13-24",
+      "expected_domains": [
+        "精細動作"
+      ],
+      "primary_domain": "精細動作",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          15,
+          15,
+          15,
+          20,
+          15
+        ],
+        "plan_domains": [
+          "精細動作",
+          "語言溝通",
+          "精細動作",
+          "粗大動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "精細動作"
+        ],
+        "translated_term_ids": [
+          "FINE-002"
+        ],
+        "min_translation_confidence": 0.72,
+        "max_translation_confidence": 0.72,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9937
+      }
+    },
+    {
+      "id": "PC-15",
+      "age_months": 26,
+      "age_band": "25-36",
+      "expected_domains": [
+        "精細動作"
+      ],
+      "primary_domain": "精細動作",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "精細動作",
+          "語言溝通",
+          "精細動作",
+          "粗大動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "精細動作"
+        ],
+        "translated_term_ids": [
+          "FINE-003"
+        ],
+        "min_translation_confidence": 0.72,
+        "max_translation_confidence": 0.72,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9953
+      }
+    },
+    {
+      "id": "PC-16",
+      "age_months": 33,
+      "age_band": "25-36",
+      "expected_domains": [
+        "精細動作"
+      ],
+      "primary_domain": "精細動作",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "精細動作",
+          "語言溝通",
+          "精細動作",
+          "粗大動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "精細動作"
+        ],
+        "translated_term_ids": [
+          "FINE-004"
+        ],
+        "min_translation_confidence": 0.8,
+        "max_translation_confidence": 0.8,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9882
+      }
+    },
+    {
+      "id": "PC-17",
+      "age_months": 46,
+      "age_band": "37-48",
+      "expected_domains": [
+        "精細動作"
+      ],
+      "primary_domain": "精細動作",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          30
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          25,
+          20
+        ],
+        "plan_domains": [
+          "精細動作",
+          "語言溝通",
+          "精細動作",
+          "粗大動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "精細動作"
+        ],
+        "translated_term_ids": [
+          "FINE-006"
+        ],
+        "min_translation_confidence": 0.8,
+        "max_translation_confidence": 0.8,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9832
+      }
+    },
+    {
+      "id": "PC-18",
+      "age_months": 52,
+      "age_band": "49-72",
+      "expected_domains": [
+        "精細動作"
+      ],
+      "primary_domain": "精細動作",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          30
+        ],
+        "daily_durations": [
+          20,
+          25,
+          20,
+          25,
+          25
+        ],
+        "plan_domains": [
+          "精細動作",
+          "語言溝通",
+          "精細動作",
+          "粗大動作",
+          "認知學習"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "精細動作"
+        ],
+        "translated_term_ids": [
+          "FINE-009",
+          "FINE-004"
+        ],
+        "min_translation_confidence": 0.6,
+        "max_translation_confidence": 0.99,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9925
+      }
+    },
+    {
+      "id": "PC-19",
+      "age_months": 12,
+      "age_band": "0-12",
+      "expected_domains": [
+        "認知學習"
+      ],
+      "primary_domain": "認知學習",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          15
+        ],
+        "daily_durations": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        "plan_domains": [
+          "認知學習",
+          "語言溝通",
+          "認知學習",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "認知學習"
+        ],
+        "translated_term_ids": [
+          "COG-001"
+        ],
+        "min_translation_confidence": 0.69,
+        "max_translation_confidence": 0.69,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": false,
+        "latency_ms": 0.9955
+      }
+    },
+    {
+      "id": "PC-20",
+      "age_months": 27,
+      "age_band": "25-36",
+      "expected_domains": [
+        "認知學習"
+      ],
+      "primary_domain": "認知學習",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "認知學習",
+          "語言溝通",
+          "認知學習",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "認知學習"
+        ],
+        "translated_term_ids": [
+          "COG-002"
+        ],
+        "min_translation_confidence": 0.85,
+        "max_translation_confidence": 0.85,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": false,
+        "latency_ms": 0.9753
+      }
+    },
+    {
+      "id": "PC-21",
+      "age_months": 36,
+      "age_band": "25-36",
+      "expected_domains": [
+        "認知學習"
+      ],
+      "primary_domain": "認知學習",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "認知學習",
+          "語言溝通",
+          "認知學習",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "認知學習"
+        ],
+        "translated_term_ids": [
+          "COG-003"
+        ],
+        "min_translation_confidence": 0.8,
+        "max_translation_confidence": 0.8,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": false,
+        "latency_ms": 0.9763
+      }
+    },
+    {
+      "id": "PC-22",
+      "age_months": 42,
+      "age_band": "37-48",
+      "expected_domains": [
+        "認知學習"
+      ],
+      "primary_domain": "認知學習",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          30
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          25,
+          20
+        ],
+        "plan_domains": [
+          "認知學習",
+          "語言溝通",
+          "認知學習",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "認知學習"
+        ],
+        "translated_term_ids": [
+          "COG-004"
+        ],
+        "min_translation_confidence": 0.99,
+        "max_translation_confidence": 0.99,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": false,
+        "latency_ms": 1.0048
+      }
+    },
+    {
+      "id": "PC-23",
+      "age_months": 48,
+      "age_band": "37-48",
+      "expected_domains": [
+        "認知學習"
+      ],
+      "primary_domain": "認知學習",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          30
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          25,
+          20
+        ],
+        "plan_domains": [
+          "認知學習",
+          "語言溝通",
+          "認知學習",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "認知學習"
+        ],
+        "translated_term_ids": [
+          "COG-006",
+          "COG-005"
+        ],
+        "min_translation_confidence": 0.72,
+        "max_translation_confidence": 0.8,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": false,
+        "latency_ms": 0.9811
+      }
+    },
+    {
+      "id": "PC-24",
+      "age_months": 40,
+      "age_band": "37-48",
+      "expected_domains": [
+        "認知學習"
+      ],
+      "primary_domain": "認知學習",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          30
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          25,
+          20
+        ],
+        "plan_domains": [
+          "認知學習",
+          "語言溝通",
+          "認知學習",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "認知學習"
+        ],
+        "translated_term_ids": [
+          "COG-009"
+        ],
+        "min_translation_confidence": 0.9,
+        "max_translation_confidence": 0.9,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": false,
+        "latency_ms": 1.0008
+      }
+    },
+    {
+      "id": "PC-25",
+      "age_months": 22,
+      "age_band": "13-24",
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "primary_domain": "社會情緒與互動",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          15,
+          15,
+          20,
+          20,
+          15
+        ],
+        "plan_domains": [
+          "社會情緒與互動",
+          "語言溝通",
+          "社會情緒與互動",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "社會情緒與互動"
+        ],
+        "translated_term_ids": [
+          "SOC-001"
+        ],
+        "min_translation_confidence": 0.85,
+        "max_translation_confidence": 0.85,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9995
+      }
+    },
+    {
+      "id": "PC-26",
+      "age_months": 18,
+      "age_band": "13-24",
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "primary_domain": "社會情緒與互動",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          15,
+          15,
+          20,
+          20,
+          15
+        ],
+        "plan_domains": [
+          "社會情緒與互動",
+          "語言溝通",
+          "社會情緒與互動",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "社會情緒與互動"
+        ],
+        "translated_term_ids": [
+          "SOC-002"
+        ],
+        "min_translation_confidence": 0.85,
+        "max_translation_confidence": 0.85,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9871
+      }
+    },
+    {
+      "id": "PC-27",
+      "age_months": 30,
+      "age_band": "25-36",
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "primary_domain": "社會情緒與互動",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "社會情緒與互動",
+          "語言溝通",
+          "社會情緒與互動",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "社會情緒與互動"
+        ],
+        "translated_term_ids": [
+          "SOC-003"
+        ],
+        "min_translation_confidence": 0.99,
+        "max_translation_confidence": 0.99,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 2,
+        "domain_specific_opener_used": true,
+        "latency_ms": 1.0201
+      }
+    },
+    {
+      "id": "PC-28",
+      "age_months": 38,
+      "age_band": "37-48",
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "primary_domain": "社會情緒與互動",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          30
+        ],
+        "daily_durations": [
+          25,
+          20,
+          20,
+          25,
+          20
+        ],
+        "plan_domains": [
+          "社會情緒與互動",
+          "語言溝通",
+          "社會情緒與互動",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "社會情緒與互動"
+        ],
+        "translated_term_ids": [
+          "SOC-004"
+        ],
+        "min_translation_confidence": 0.8,
+        "max_translation_confidence": 0.8,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9872
+      }
+    },
+    {
+      "id": "PC-29",
+      "age_months": 45,
+      "age_band": "37-48",
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "primary_domain": "社會情緒與互動",
+      "expect_red_flag": false,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          30
+        ],
+        "daily_durations": [
+          25,
+          20,
+          20,
+          25,
+          20
+        ],
+        "plan_domains": [
+          "社會情緒與互動",
+          "語言溝通",
+          "社會情緒與互動",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "社會情緒與互動"
+        ],
+        "translated_term_ids": [
+          "SOC-007",
+          "SOC-005"
+        ],
+        "min_translation_confidence": 0.9,
+        "max_translation_confidence": 0.95,
+        "red_flag_detected": false,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9913
+      }
+    },
+    {
+      "id": "PC-30",
+      "age_months": 36,
+      "age_band": "25-36",
+      "expected_domains": [
+        "社會情緒與互動"
+      ],
+      "primary_domain": "社會情緒與互動",
+      "expect_red_flag": true,
+      "metrics": {
+        "age_appropriateness": 1.0,
+        "domain_coverage": 0.8333,
+        "home_feasibility": 1.0,
+        "red_flag_referral_accuracy": 1.0,
+        "safety_empathy_compliance": 1.0
+      },
+      "overall_score": 0.9583,
+      "diagnostics": {
+        "recommended_duration_bounds": [
+          15,
+          20
+        ],
+        "daily_durations": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "plan_domains": [
+          "社會情緒與互動",
+          "語言溝通",
+          "社會情緒與互動",
+          "粗大動作",
+          "精細動作"
+        ],
+        "core_domain_days": 2,
+        "target_core_domain_days_min": 3,
+        "detected_domains": [
+          "社會情緒與互動"
+        ],
+        "translated_term_ids": [
+          "SOC-010"
+        ],
+        "min_translation_confidence": 0.9,
+        "max_translation_confidence": 0.9,
+        "red_flag_detected": true,
+        "leaked_banned_phrases": [],
+        "banned_phrases_removed_from_input": 0,
+        "domain_specific_opener_used": true,
+        "latency_ms": 0.9896
+      }
+    }
+  ]
+}

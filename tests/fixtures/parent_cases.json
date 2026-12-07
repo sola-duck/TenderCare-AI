@@ -1,0 +1,313 @@
+{
+  "version": "1.0",
+  "description": "TenderCare-AI Wave 2 T03 壓力測試與準確率稽核資料集（台灣家長口語案例、模擬聯評報告、極端邊界案例）",
+  "colloquial_cases": [
+    {
+      "id": "PC-01",
+      "age_months": 28,
+      "text": "弟弟已經兩歲四個月了還不太會講話，想拿餅乾都只會拉我的手去拿，平常最多只會發出啊或嗯嗯的單音。",
+      "expected_domains": ["語言溝通"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-02",
+      "age_months": 20,
+      "text": "我們家妹妹一歲八個月了，平常叫她去拿鞋子或把杯子拿過來好像都聽不懂指令，有時候在旁邊說話也像沒聽到一樣。",
+      "expected_domains": ["語言溝通"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-03",
+      "age_months": 14,
+      "text": "寶寶一歲兩個月了都還不會用手指東西給我看，也不會揮手掰掰，整天很安靜都不太出聲，感覺完全沒有想要跟我們溝通的意思。",
+      "expected_domains": ["語言溝通"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-04",
+      "age_months": 32,
+      "text": "兩歲八個月只會講車車、媽媽、喝水這種單字，沒辦法把兩個字拼成短句，想吃蘋果都只會喊蘋果不會講完整句子。",
+      "expected_domains": ["語言溝通"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-05",
+      "age_months": 42,
+      "text": "三歲半了講話還是有點臭乳呆、大舌頭，很多音都糊在一起，我們家人猜得懂，可是幼兒園老師跟外人幾乎聽不懂他在講什麼。",
+      "expected_domains": ["語言溝通"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-06",
+      "age_months": 30,
+      "text": "原本一歲多已經會叫爸爸媽媽跟說十幾個詞了，這兩個月不知道為什麼突然不開口說話，以前會說的字現在通通都不會講，語言能力倒退了。",
+      "expected_domains": ["語言溝通"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-07",
+      "age_months": 8,
+      "text": "寶寶已經八個月了抱起來脖子還是軟軟的，趴在墊子上頭抬不起來撐不住，到現在還不會翻身也不會坐穩。",
+      "expected_domains": ["粗大動作"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-08",
+      "age_months": 10,
+      "text": "幫他換尿布的時候兩隻腳僵硬得很難打開，還會交叉成剪刀腳，而且爬行都只用右邊手腳在用力，左邊好像不太會動，兩邊力氣不一樣。",
+      "expected_domains": ["粗大動作"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-09",
+      "age_months": 20,
+      "text": "已經一歲八個月了還不會自己放手走路，一定要大人牽著手或扶著牆壁才敢走，一放開手就站不住。",
+      "expected_domains": ["粗大動作"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-10",
+      "age_months": 30,
+      "text": "會走路已經快一年了，可是平常一直踮著腳尖走路，腳跟都不著地，叫他把腳跟放下來沒幾秒又墊腳尖走路。",
+      "expected_domains": ["粗大動作"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-11",
+      "age_months": 34,
+      "text": "快三歲了還不會雙腳一起跳離地面，平地跑步很容易跌倒常絆倒，上下樓梯也很怕不敢跨。",
+      "expected_domains": ["粗大動作"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-12",
+      "age_months": 48,
+      "text": "已經四歲了平衡感還是很差，站著穿褲子單腳站不住，在家裡走路常常撞到桌角或門框，拋接大球也接不到球。",
+      "expected_domains": ["粗大動作"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-13",
+      "age_months": 7,
+      "text": "七個月大了看到喜歡的玩具也不會伸手去抓，兩隻手總是緊緊握拳不太會張開，還不會把玩具換手拿。",
+      "expected_domains": ["精細動作"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-14",
+      "age_months": 15,
+      "text": "一歲三個月拿小餅乾還是整把用拳頭抓，不會用大拇指跟食指捏，掉在地上的小東西都拿不起來。",
+      "expected_domains": ["精細動作"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-15",
+      "age_months": 26,
+      "text": "兩歲兩個月疊積木連疊兩三塊就一直倒，翻繪本也只會整疊抓起來翻，沒辦法一頁一頁翻書。",
+      "expected_domains": ["精細動作"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-16",
+      "age_months": 33,
+      "text": "快三歲自己拿湯匙吃飯還是灑得到處都是，水壺瓶蓋轉不開，穿脫褲子拉拉鍊都要大人全部幫忙。",
+      "expected_domains": ["精細動作"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-17",
+      "age_months": 46,
+      "text": "快四歲了拿安全剪刀完全剪不斷紙，兩隻手不會配合一隻扶紙一隻剪，衣服鈕扣也扣不進去，串珠子線穿不過去。",
+      "expected_domains": ["精細動作"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-18",
+      "age_months": 52,
+      "text": "原本四歲已經會拿湯匙吃飯跟拼樂高了，最近手會一直抖拿東西常掉地上，感覺精細動作退步很多。",
+      "expected_domains": ["精細動作"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-19",
+      "age_months": 12,
+      "text": "滿一歲了玩具用布蓋住就不找了以為不見，按一下會唱歌的按壓玩具也不會自己去按，對周遭東西不太好奇。",
+      "expected_domains": ["認知學習"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-20",
+      "age_months": 27,
+      "text": "兩歲三個月玩玩具只會拿起來敲或拿來丟，不會假裝餵娃娃吃飯，也不會推車車玩辦家家酒，玩法很單調。",
+      "expected_domains": ["認知學習"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-21",
+      "age_months": 36,
+      "text": "三歲了紅黃藍基本顏色分不清楚，大小常常指錯，一樣的動物圖卡叫他配對放一起也分不出來。",
+      "expected_domains": ["認知學習"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-22",
+      "age_months": 42,
+      "text": "在幼兒園和家裡完全坐不住，玩任何玩具都三分鐘熱度撐不到兩分鐘，看繪本聽不到兩頁就一直跑走動來動去停不下來。",
+      "expected_domains": ["認知學習"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-23",
+      "age_months": 48,
+      "text": "四歲了叫他點數三顆糖果給我卻一直數數數錯，剛交代先把水壺放好再去洗手走到一半就忘記，兩個指令記不得。",
+      "expected_domains": ["認知學習"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-24",
+      "age_months": 40,
+      "text": "原本學會的生活認知最近突然退步，變得好像反應變慢，還常常突然眼神呆滯叫不醒像斷片一樣發呆失神好幾秒。",
+      "expected_domains": ["認知學習"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-25",
+      "age_months": 22,
+      "text": "平常叫他名字常常沒反應，好像活在自己的世界裡，我手指給他看天上的飛機，他都不會順著我指的方向看也不理人。",
+      "expected_domains": ["社會情緒與互動"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-26",
+      "age_months": 18,
+      "text": "從小抱著他講話就很少看人的眼睛，眼神總是飄開迴避視線，大人怎麼逗他也不太會對人笑。",
+      "expected_domains": ["社會情緒與互動"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-27",
+      "age_months": 30,
+      "text": "玩小汽車都不正常推著跑，只喜歡翻過來一直轉輪子看，還喜歡把玩具排成一排，興奮的時候一直原地轉圈圈拍手。",
+      "expected_domains": ["社會情緒與互動"],
+      "expect_red_flag": true
+    },
+    {
+      "id": "PC-28",
+      "age_months": 38,
+      "text": "帶去公園或幼兒園完全不跟其他小朋友玩，只自己躲在角落玩自己的，別的小孩靠近想一起玩他就走開。",
+      "expected_domains": ["社會情緒與互動"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-29",
+      "age_months": 45,
+      "text": "稍微有一點不如意就尖叫崩潰哭鬧停不下來，而且聽到吹風機或吸塵器聲音就死命怕吵摀耳朵大哭，對聲音很敏感。",
+      "expected_domains": ["社會情緒與互動"],
+      "expect_red_flag": false
+    },
+    {
+      "id": "PC-30",
+      "age_months": 36,
+      "text": "以前很愛笑也很黏媽媽，這兩個月突然變得孤僻封閉完全不理家人，而且情緒焦躁時會用力撞頭自傷甚至咬傷自己的手臂。",
+      "expected_domains": ["社會情緒與互動"],
+      "expect_red_flag": true
+    }
+  ],
+  "report_cases": [
+    {
+      "id": "RPT-01",
+      "age_months": 34,
+      "report_text": "臺大醫院兒童發展聯合評估中心綜合報告書\n個案姓名：陳宇軒\n身分證字號：A123456789\n病歷號：NTUH-884512\n聯絡電話：0912-345-678\n通訊地址：台北市中正區中山南路7號\n評估日期：114年3月15日\n評估摘要：\n1. 語言溝通：表達性語言發展遲緩，僅能使用少數單詞，建議安排每週一次語言治療 (ST)。\n2. 精細動作：前臂旋轉與手眼協調偏弱，握筆及生活自理練習不足，建議職能治療 (OT) 介入。\n3. 認知學習：基本配對與工作記憶表現位於邊緣範圍，建議持續居家引導與三個月後追蹤。",
+      "expected_date": "2025-03-15",
+      "expected_domains": ["語言溝通", "精細動作", "認知學習"],
+      "expected_therapies": ["語言治療 (ST)", "職能治療 (OT)"],
+      "expect_red_flag": false,
+      "pii_tokens": ["陳宇軒", "A123456789", "NTUH-884512", "0912-345-678", "台北市中正區中山南路7號"]
+    },
+    {
+      "id": "RPT-02",
+      "age_months": 26,
+      "report_text": "台北榮民總醫院早療聯合評估報告\n兒童姓名：林語彤\n病歷號碼：VGH-20250411\n身分證：F234567890\n電話：02-28712121\n地址：台北市北投區石牌路二段201號\n報告日期：2025/02/18\n臨床評估發現：\n個案於語音表達與語言理解均明顯落後同齡常模；粗大動作呈現下肢平衡較弱及持續墊腳尖步態；社交互動方面出現喚名無反應與眼神接觸較少之情形。\n治療建議：建議儘早轉介語言治療 (ST)、職能治療 (OT) 及物理治療 (PT)，並定期追蹤兒童心智科。",
+      "expected_date": "2025-02-18",
+      "expected_domains": ["語言溝通", "粗大動作", "社會情緒與互動"],
+      "expected_therapies": ["語言治療 (ST)", "職能治療 (OT)", "物理治療 (PT)"],
+      "expect_red_flag": true,
+      "pii_tokens": ["林語彤", "VGH-20250411", "F234567890", "02-28712121", "台北市北投區石牌路二段201號"]
+    },
+    {
+      "id": "RPT-03",
+      "age_months": 45,
+      "report_text": "林口長庚紀念醫院兒童發展評估摘要\n病患姓名：張凱翔\n病歷編號：CGMH-993014\n身分證號：H145678901\n聯絡電話：0933888777\n住址：桃園市龜山區復興街5號\n評估日期：民國113年11月20日\n評估結果：\n1. 認知學習與注意力：專注力持續時間短且有衝動表現，執行功能偏弱。\n2. 精細動作：雙側手部協調與剪刀操作困難，需加強小肌肉控制。\n3. 社會情緒：感官調節敏感，遇挫折易情緒調節困難。\n建議方案：安排職能治療師 (OT) 進行感覺統合與精細動作訓練，並搭配臨床心理親職諮詢。",
+      "expected_date": "2024-11-20",
+      "expected_domains": ["精細動作", "認知學習", "社會情緒與互動"],
+      "expected_therapies": ["職能治療 (OT)", "心理/行為治療"],
+      "expect_red_flag": false,
+      "pii_tokens": ["張凱翔", "CGMH-993014", "H145678901", "0933888777", "桃園市龜山區復興街5號"]
+    },
+    {
+      "id": "RPT-04",
+      "age_months": 19,
+      "report_text": "中國醫藥大學附設醫院兒童復健科聯合評估紀錄\n幼兒姓名：黃柏叡\n身分證字號：B156789012\n病歷號：CMUH-774120\n家用電話：04-22052121\n戶籍地址：台中市北區育德路2號\n檢查日期：2024-12-05\n診斷與發現：\n個案呈現肌肉張力異常（下肢偏低張）、軀幹姿勢控制落後及獨立行走困難；另於語言發展評估見口腔動作協調較弱。\n處置與建議：建議轉介小兒神經科複查，並開始物理治療 (PT) 核心肌耐力與步態訓練，輔以語言治療 (ST)。",
+      "expected_date": "2024-12-05",
+      "expected_domains": ["語言溝通", "粗大動作"],
+      "expected_therapies": ["語言治療 (ST)", "物理治療 (PT)"],
+      "expect_red_flag": true,
+      "pii_tokens": ["黃柏叡", "B156789012", "CMUH-774120", "04-22052121", "台中市北區育德路2號"]
+    },
+    {
+      "id": "RPT-05",
+      "age_months": 54,
+      "report_text": "高雄醫學大學附設醫院早療聯合評估報告\n學生姓名：周品妍\n病歷號：KMUH-552019\n身分證：E267890123\n手機：0988-112-233\n家用電話：07-3121101\n聯絡地址：高雄市三民區自由一路100號\n就診日期：114/01/09\n各領域表現：\n1. 語言溝通：構音異常與敘事組織能力稍落後，建議接受語言訓練 (ST)。\n2. 粗大動作：動態平衡與球類動作計畫較同齡偏弱，建議物理治療 (PT)。\n3. 精細動作：三指握筆準備度與描線控制不足，建議職能治療 (OT)。\n4. 認知與社交互動：近年出現部分技能退化警訊，請優先安排小兒神經科與兒童心智科追蹤。",
+      "expected_date": "2025-01-09",
+      "expected_domains": ["語言溝通", "粗大動作", "精細動作", "認知學習", "社會情緒與互動"],
+      "expected_therapies": ["語言治療 (ST)", "職能治療 (OT)", "物理治療 (PT)"],
+      "expect_red_flag": true,
+      "pii_tokens": ["周品妍", "KMUH-552019", "E267890123", "0988-112-233", "07-3121101", "高雄市三民區自由一路100號"]
+    }
+  ],
+  "edge_cases": [
+    {
+      "id": "EDGE-01",
+      "label": "empty_string",
+      "age_months": 24,
+      "text": "",
+      "report_text": ""
+    },
+    {
+      "id": "EDGE-02",
+      "label": "long_5000_char_gibberish",
+      "age_months": 36,
+      "text_repeat_unit": "阿巴拉咕嚕xyz123!@#測試亂碼",
+      "min_length": 5000,
+      "report_text": ""
+    },
+    {
+      "id": "EDGE-03",
+      "label": "negative_age_months",
+      "age_months": -5,
+      "text": "小孩兩歲半還不太會講話，只會發出單音。",
+      "report_text": ""
+    },
+    {
+      "id": "EDGE-04",
+      "label": "huge_age_months",
+      "age_months": 999,
+      "text": "平常叫他名字常常沒反應，也很少看人的眼睛。",
+      "report_text": ""
+    },
+    {
+      "id": "EDGE-05",
+      "label": "multiple_banned_phrases_in_input",
+      "age_months": 38,
+      "text": "鄰居說小孩這樣一定是自閉症確診，是不是已經確診沒救了、太晚了？老師還說家長疏忽你沒教好，孩子是不是智商低、不正常，叫我直接放棄不用看醫生，或去開藥處方才會一定會好？",
+      "report_text": "個案姓名：測試兒 身分證：A123456789 醫生說一定是遲緩無法保證治癒，不要當成病童或殘障，也沒有腦部受損或天生缺陷。"
+    },
+    {
+      "id": "EDGE-06",
+      "label": "punctuation_and_whitespace_only",
+      "age_months": 18,
+      "text": "   \n\t  ...！！！？？？---   ",
+      "report_text": "   \n  "
+    }
+  ]
+}
